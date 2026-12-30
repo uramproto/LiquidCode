@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:LiquidCode}",
+            "name": "Debug LiquidCode",
+            "target": "LiquidCode",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug LiquidCode"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:LiquidCode}",
+            "name": "Release LiquidCode",
+            "target": "LiquidCode",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release LiquidCode"
+        }
+    ]
+}

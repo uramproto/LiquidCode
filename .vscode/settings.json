@@ -1,0 +1,18 @@
+{
+  // Swift Package Manager clones dependencies (as git repos) into .build/checkouts.
+  // Keep them out of Source Control, the Explorer, and search.
+  "git.repositoryScanIgnoredFolders": [".build", "build", "node_modules"],
+  "git.openRepositoryInParentFolders": "never",
+  "files.exclude": {
+    "**/.build": true,
+    "**/.swiftpm": true
+  },
+  "search.exclude": {
+    "**/.build": true,
+    "build": true
+  },
+  "files.watcherExclude": {
+    "**/.build/**": true,
+    "build/**": true
+  }
+}
